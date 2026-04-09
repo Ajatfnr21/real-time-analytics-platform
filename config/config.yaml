@@ -1,0 +1,25 @@
+# Real Time Analytics Platform Configuration
+
+app:
+  name: "Real Time Analytics Platform"
+  version: "2.0.0"
+  debug: false
+
+features:
+  - Sub-second latency
+  - 1TB/day
+  - Dashboards
+
+tech_stack:
+  - ClickHouse
+  - Kafka
+  - Grafana
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(message)s"
